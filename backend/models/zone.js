@@ -3,7 +3,7 @@ module.exports = (sequelize, DataTypes) => {
     zone_name: DataTypes.STRING,
     nitrogen: DataTypes.FLOAT,
     phosphorus: DataTypes.FLOAT,
-    potassium: DataTypes.FLOAT,
+    potassium: DataTypes.FLOAT
   },{
     timestamps: false // 🔥 disables createdAt and updatedAt 
   });

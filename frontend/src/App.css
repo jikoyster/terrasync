@@ -45,16 +45,21 @@ form{
     font-size: 1em;
     border: 1px solid #ccc;
   }
-  button:hover{
+  
+}
+button:hover{
     cursor: pointer;
   }
-}
 table{
-  width: 60%;
+  width: 50%;
 
   tr{
     td:last-child{
       text-align: center;
     }
   }
+}
+
+input{
+  width: 150px;
 }
