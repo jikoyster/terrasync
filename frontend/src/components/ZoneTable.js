@@ -37,7 +37,7 @@ const ZoneTable = () => {
     } else {
       await createZone(formData);
     }
-    setFormData({ zone_name: '', nitrogen: '', phosphorus: '', potassium: '' }); //set fields to blank after submitting
+    setFormData({ zone_name: '', nitrogen: '', phosphorus: '', potassium: '' }); //set fields to default placeholder after submitting
     fetchData();
   };
 
