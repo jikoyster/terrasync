@@ -3,7 +3,7 @@
 FOR BACKEND
 - using postgres database
 - edit env file for database credentials:<br />
-    DB_NAME=terrasync
+    DB_NAME=terrasync  
     DB_USER=postgres
     DB_PASS=1234
     DB_HOST=localhost
