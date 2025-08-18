@@ -1,8 +1,8 @@
 # terrasync
 
 FOR BACKEND
-- using postgres database__
-- edit env file for database credentials:
+- using postgres database
+- edit env file for database credentials:<br />
     DB_NAME=terrasync
     DB_USER=postgres
     DB_PASS=1234
