@@ -1,3 +1,12 @@
 # terrasync
 
-you still have to setup your 'backend/.env' file for the database
+FOR BACKEND
+- using postgres database
+- edit env file for database credentials:  
+    DB_NAME=terrasync  
+    DB_USER=postgres  
+    DB_PASS=1234  
+    DB_HOST=localhost  
+    DB_PORT=5432  
+    PORT=3000  
+ 
